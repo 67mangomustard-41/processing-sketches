@@ -13,6 +13,22 @@ fill(0);                                  // black, the same as the background
 triangle(100, 100, 170, 60, 170, 140);    // cover-up: the mouth
 
 // Ghost (top-right quarter)
+fill(255,0,0);
+ellipse(300,80,100,100);
+rect(250,80,100,70);
+fill(255);
+ellipse(282,85,26,32);
+ellipse(318,85,26,32);
+fill(0,0,255);
+ellipse(288,90,12,14);
+ellipse(324,90,12,14);
+fill(0);
+triangle(275,135,289,150,261,150);
+triangle(300,135,286,150,314,150);
+triangle(325,135,339,150,311,150);
+
+
+
 
 // Power-up (bottom-left quarter)
 

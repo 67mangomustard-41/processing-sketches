@@ -1,1 +1,13 @@
-size(200,200)1  ```  
+size(200,200);
+background(#50A4E3);
+noFill();
+strokeWeight(6);
+stroke(#EFF256);
+ellipse(40,100,40,40);
+ellipse(100,60,40,40);
+ellipse(160,100,40,40);
+noStroke();
+fill(#447914);
+rect(0,140,200,200);
+fill(#8B612D);
+rect(0,160,200,200);

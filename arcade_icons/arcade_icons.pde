@@ -37,3 +37,10 @@ fill(#837718);
 rect(90,250,20,100);
 
 // My icon (bottom-right quarter)
+noFill();
+stroke(255,255,0);
+strokeWeight(10);
+ellipse(300,300,100,75);
+fill(0,0,255);
+noStroke();
+rect(280,240,40,20);

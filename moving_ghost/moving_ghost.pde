@@ -1,9 +1,10 @@
 // moving_ghost.pde
 // A ghost that moves, drawn with variables
 // By: Dylan Brown
-int ghostX = 50;   // the center of the ghost's dome
-int ghostY = 150;
-int speed = 8;   // pixels per frame
+// Data dictionary
+int ghostX = 50;    // x of the dome's center, in pixels: 50 to 350
+int ghostY = 150;  //y of the dome's center, in pixels: 0 to 120
+int speed = 8;   // how fast the ghost moves, in pixles 0 to 8
 void setup() {
   size(400, 400);
   noStroke();
